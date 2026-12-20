@@ -1,3 +1,7 @@
+> [!IMPORTANT]
+> All of these are generated using AI without human review
+> this for track my progress...
+
 # Systems & TUI Roadmap
 
 Personal progress tracker, study journal, and Beej-style book list for **C → Go (TUI) → Rust**, built with **React + Vite + Bun**.
